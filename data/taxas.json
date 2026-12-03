@@ -1,23 +1,23 @@
 {
-  "data_atualizacao": "2026-12-02",
+  "data_atualizacao": "2026-12-03",
   "selic_meta": 13.75,
   "cdi_over": 13.65,
   "ipca_12m": 4.63,
   "ipca_mensal": 0.14,
-  "tr_mensal": 0.1445,
-  "tesouro_prefixado_nominal": 13.55,
-  "tesouro_ipca_mais": 7.21,
-  "tesouro_selic_taxa": 0.03,
+  "tr_mensal": 0.1705,
+  "tesouro_prefixado_nominal": 13.53,
+  "tesouro_ipca_mais": 7.23,
+  "tesouro_selic_taxa": 0.06,
   "cdb_100_cdi_bruto_anual": 13.65,
   "cdb_100_cdi_liquido_12m": 11.26,
   "lci_lca_85_cdi": 11.6,
   "fundo_di_liquido": 13.4,
-  "poupanca_mensal": 0.6445,
-  "poupanca_anual_aprox": 8.014,
+  "poupanca_mensal": 0.6705,
+  "poupanca_anual_aprox": 8.349,
   "taxa_admin_fundo_di": 0.25,
   "fonte": {
     "bcb_sgs": "https://api.bcb.gov.br/dados",
     "tesouro_direto": "https://www.tesourodireto.com.br",
-    "atualizado_em": "2026-12-02T07:40:05"
+    "atualizado_em": "2026-12-03T12:22:38"
   }
 }
